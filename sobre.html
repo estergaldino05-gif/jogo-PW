@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORSAKEN ASHES.com</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <!--Carrossel--> 
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css'>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css'>
+    <link rel="stylesheet" href="https://www.loopnerd.com.br/artigos/jquery/carrossel-html-e-css-pronto/css/style-carousel.css">
+<!--Carrossel-->
+
+</head>
+<body>
+    <header>
+     <div class="logo">
+   <img src="logo.png" alt="Logo ECORunner">
+    <span class="logo-text">FORSAKEN ASHES</span>
+  </div>
+  </div>
+   <div class="navbar">
+    
+    <a href="home.html">Home</a>
+    <a href="#">Sobre o jogo</a>
+    <a href="comojogar.html">Como jogar</a>
+    <a href="baixar.html"  class="Baixe">Jogue agora</a>
+    <a href="personagens.html">Personagens</a>
+   </div>
+    </header>
+   <div class="main3">
+    <img src="IMG1.png" alt="" class="img2">
+    <img src="img2.png" alt="" class="img1">
+    <h3 class="titulo"> Sobre o jogo</h3>
+    <p>Um ex-soldado vive nos restos <br>
+       do que um dia foi uma cidade,<br>
+       mas agora se encontra destruída <br>
+       por conta de guerras e conflitos. <br>
+       Explore e sobreviva nessa terra <br>
+       para um dia viver uma vida pacífica.</p>
+   </div>
+
+   <div class="main4"> 
+    <div class="desen">
+     <p>Desenvolvedores</p>
+    </div>
+    
+  <div class="carousel">
+        
+    <div><img src="augusto.png"><h3> Augusto</h3> 
+   <p> Desenvolvedor do jogo</p></div>
+    <div><img src="bia.png"><h3>Beatriz </h3>
+   <p> Documentação World</p></div>
+    <div><img src="bruno.png"><h3>Bruno </h3>
+    <p>Desenvolvedor do jogo</p></div>
+    <div><img src="ester.png"><h3>Ester </h3>
+    <p>Front-end e design</p></div>
+    <div><img src="Geovanna.png"><h3>Geovanna</h3> 
+   <p> Documentação World</p></div>
+    <div><img src="guilherme.png"><h3> Guilherme </h3> 
+    <p>Desenvolvedor do jogo</p></div>
+                  
+  </div><!--Carrossel-->
+    
+        
+       <!--Inicio Carrossel-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.js"></script>
+<script type="text/javascript">
+
+    if (navigator.userAgent.match(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/)) {
+        
+        //Carrossel Condição MOBILE
+        $(document).ready(function(){
+          
+          $('.carousel').slick({
+          slidesToShow:1,
+          dots:true,
+          centerMode: true,
+          });
+        
+        });
+    
+    }else{   
+       
+        //Carrossel Condição DESKTOP
+        $(document).ready(function(){
+          
+          $('.carousel').slick({
+          slidesToShow:3,
+          dots:true,
+          centerMode: true,
+          });
+        
+        });
+
+    }
+    // Slick version 1.5.8
+
+</script>
+<!--Fim Carrossel-->
+   </div>
+   <footer class="footer">
+    <p class="veri">© 2025 FORSAKEN ASHES- Todos os direitos reservados.</p>
+</footer>
+</html>

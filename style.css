@@ -1,0 +1,492 @@
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #000000;
+  color: #fff;
+}
+header {
+  background: #000000;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #2ecc71;
+}
+
+.navbar a{
+    color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+  
+}
+.navbar a:hover{
+    color: #2ecc71;
+    
+}
+
+.Baixe{
+    display: inline-block;
+  padding: 10px 20px;
+  background: #e9c63c; /* amarelo */
+  color: #0f0f0f;      /* texto preto */
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+    
+}
+
+.Baixe:hover{
+    background: #d4ac0d;
+}
+.logo {
+  display: flex;          
+  align-items: center;    
+  gap: 8px;               
+}
+
+.logo img {
+  height: 50px;
+}
+
+.logo-text {
+  color: #2ecc71;
+  font-size: 1.2rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.main{
+    background: linear-gradient(to bottom, #000000,#061305);
+    display: flex;            
+    justify-content: space-between; 
+    align-items: center;     
+    padding: 20px; 
+}
+
+.main img{
+    height: 300px;
+    border-radius: 3%;
+    position: relative;
+    
+}
+
+.frase{
+    color: #d4ac0d;
+    font-size: 2rem;
+    position: relative;
+
+    margin-top: 0px;
+}
+.frase2{
+    color: #2ecc71;
+ font-size: 1.2rem;
+ position: absolute;
+ margin-top: 10%;
+ 
+}
+.botton1{
+    display: inline-block;
+  padding: 10px 20px;
+  background: #e9c63c; /* amarelo */
+  color: #0f0f0f;      /* texto preto */
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+  position: absolute;
+  margin-top: 17%;
+  margin-right: 5%;
+}
+
+.botton1:hover{
+     background: #d4ac0d;
+}
+
+.botton2{
+     display: inline-block;
+  padding: 10px 20px;
+  background: #2ecc71; 
+  color: #0f0f0f;      
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+  position: absolute;
+  margin-top: 17%;
+  margin-left: 15%;
+}
+.botton2:hover{
+    background: #1d8347;
+}
+
+.imagem{
+    display: flex;
+    align-items: right;
+    margin-right: 3%;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.main2{
+    
+    color: #000000;
+}
+.frase3{
+    color: #d4ac0d;
+    font-size: 1.7rem;
+    text-align: left;
+    padding-left: 10px;
+}
+
+
+
+
+
+
+
+.beneficios {
+  display: flex;
+  gap: 20%; 
+  align-items: center;
+
+  
+}
+
+.beneficio {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-left: 10px;
+}
+
+.icone {
+  font-size: 24px;
+  color: #f2d93c; /* cor amarela para os ícones */
+  margin-top: 3px; /* alinha melhor com o texto */
+}
+
+.texto h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #f2d93c; /* cor amarela para o título */
+}
+
+.texto p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fff; /* cor branca para a descrição */
+}
+footer{
+    background-color: #061305;
+   
+  color: #f0e68c; /* amarelo claro para o texto */
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 15px 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin-top: 50px;
+
+}
+.veri{
+    color: #fff;
+    
+}
+.main3{
+    background-color: #fff;
+    position: relative;
+}
+.img2{
+    height: 15rem;
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 10%;
+    border-radius: 1%;
+
+}
+
+.img1{
+    height: 15rem;
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 35%;
+    border-radius: 1%;
+}
+.titulo{
+    color: #d4ac0d;
+    position: absolute;
+    margin-top: 2% ;
+    margin-left: 60%;
+    font-size: 2rem;
+}
+.main3 p{
+    color: #fff;
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 5%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-large;
+    
+    
+}
+
+.desen{
+    margin-top: 22%;
+    margin-left: 2%;
+    background: linear-gradient(to bottom, #000000,#061305);
+}
+
+.desen p{
+    font-size: 1.7rem;
+    color: #1d8347;
+
+}
+
+.desen img{
+    height: 15rem;
+    width: 20rem;
+}
+
+.wrapper{
+  width:100%;
+  padding-top: 20px;
+  text-align:center;
+}
+h2{
+  font-family:sans-serif;
+  color:#fff;
+}
+.carousel{
+  width:10%;
+  margin:0px auto;
+}
+.slick-slide{
+  margin:10px;
+}
+.slick-slide img{
+  width:100px;
+  height: 250px;
+  
+  border: 3px solid #ffffff;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.wrapper .slick-dots li button:before {
+  font-size:20px!important;
+  color:white;
+}
+
+/*Controle do Carrossel*/
+.slick-dots { bottom:-25px!important; }
+
+.slick-dots li.slick-active button::before { color: #ffffff!important; }
+.slick-dots li button::before { color:#ffffff!important; font-size: 11px; }
+
+.desen p{
+  color:#1d8347;
+    
+   margin-top: 1%;
+    margin-left: 2%;
+    font-size: 2rem;
+}
+
+.carousel p{
+color:#fff;
+margin-top: 1%;
+margin-left: 30%;
+}
+.carousel h3{
+  color: #fff;
+  margin-left: 40%;
+}
+.main5 h3{
+color: #d4ac0d;
+font-size: x-large;
+margin-top: 2%;
+margin-left: 2%;
+}
+.como-jogar {
+  background: linear-gradient(to bottom, #000000, #0a5202); /* degrade verde */
+  color: #fff;
+  text-align: center;
+  padding: 40px 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding-bottom: 0; 
+}
+
+.como-jogar h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  margin-right: 85%;
+  color: #e9c63c;
+
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 120px; /* espaço entre os cards */
+}
+
+.card {
+  background-color: #000;
+  border-radius: 10px;
+  width: 160px;
+  padding: 20px 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 50px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #f8f39a; /* amarelo suave */
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.cenario img {
+  width: 100%;
+  display: block;
+  margin-top: 30px;
+}
+
+.download-section {
+  display: flex;
+  gap: 100px;
+}
+
+/* Cartões de download */
+.download-card {
+  width: 200px;
+  height: 200px;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+
+/* Ícone e texto */
+.icon {
+  font-size: 55px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.download-card p {
+  margin: 0;
+  font-size: 18px;
+  color: #000;
+  font-weight: 500;
+}
+
+.container {
+  text-align: center;
+  background: linear-gradient(to bottom, #000000,#0b4007);
+}
+
+.download-btn {
+  background-color: #fff9c4; /* amarelo suave */
+  border: none;
+  border-radius: 8px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.download-btn .icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.download-btn p {
+  color: #000;
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.h1{
+  color: #d4ac0d;
+}
+.personagens {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 40px;
+  flex-wrap: wrap; /* pra funcionar bem no celular */
+}
+
+/* ---------- CARDS DOS PERSONAGENS ---------- */
+.personagem-card {
+  background-color: #f8f6de;
+  width: 350px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.personagem-card:hover {
+  transform: scale(1.05);
+}
+
+.sprite {
+  width: 60px;
+  height: auto;
+  margin-right: 15px;
+}
+
+.info h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  color: #1a1a1a;
+}
+
+.info p {
+  color: #1a1a1a;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.container {
+  display: flex;
+  justify-content: center; /* centraliza horizontal */
+  align-items: center;     /* centraliza vertical */
+  height: 80vh;            /* altura da tela */
+  text-align: center;
+}
+
+/* Ajusta o tamanho da imagem do play */
+.download-btn .icon {
+  width: 100px;   /* ajuste o tamanho como quiser */
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
